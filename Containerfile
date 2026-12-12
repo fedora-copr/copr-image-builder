@@ -1,6 +1,6 @@
 # This Containerfile is based on an ansible playbook for provisioning Copr builders
 # https://pagure.io/fedora-infra/ansible/blob/main/f/roles/copr/backend/files/provision/provision_builder_tasks.yml
-FROM quay.io/fedora/fedora-bootc:44@sha256:db4ce967bfd6fd136ce78d898a45fcb6af9e6d00a44cf316037cbb7176b6a9d5
+FROM quay.io/fedora/fedora-bootc:44@sha256:67036f9a2e74ec4817e8fe724bf9309cd3e1557c7752bee3046f971aec51cb34
 
 # TODO work-around for wrongly generated ami
 # I guess we can remove this?
